@@ -1,0 +1,23 @@
+/* SOLCO.NANO brand logo - wide lockup on desktop, square lockup on phone (2026-12-13)
+   Source art: solco-nano-logo-wide.png (1336x145), solco-nano-logo-square.png (512x512) */
+html body .navbar .navbar-logo img.sclogo{
+  display:block;
+  width:auto;
+  height:auto;
+  max-width:100%;
+}
+/* desktop / tablet : horizontal lockup */
+html body .navbar .navbar-logo img.sclogo-wide{
+  height:1.8rem !important;
+  width:auto !important;
+}
+html body .navbar .navbar-logo img.sclogo-square{display:none !important}
+/* phone : square lockup */
+@media (max-width:767px){
+  html body .navbar .navbar-logo img.sclogo-wide{display:none !important}
+  html body .navbar .navbar-logo img.sclogo-square{
+    display:block !important;
+    height:2.6rem !important;
+    width:2.6rem !important;
+  }
+}
